@@ -365,5 +365,6 @@
 <rect x="765" y="90" width="12" height="12" rx="3" fill="#E9A64E" fill-opacity="0.55"/>
 <rect x="780" y="0" width="12" height="12" rx="3" fill="#E9A64E" fill-opacity="0.55"/>
 <rect x="780" y="15" width="12" height="12" rx="3" fill="#E9A64E" fill-opacity="1.0"/>
-<rect x="780" y="30" width="12" height="12" rx="3" fill="#E9A64E" fill-opacity="0.35"/>
+<rect x="780" y="30" width="12" height="12" rx="3" fill="#E9A64E" fill-opacity="0.55"/>
+<rect x="780" y="45" width="12" height="12" rx="3" fill="#E9A64E" fill-opacity="0.35"/>
 </svg>
